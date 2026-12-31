@@ -77,7 +77,7 @@ A chess engine that merges **negamax α–β search** with a batched **DNN evalu
 
 ---
 
-### 🏥 [Sravya Hearing Clinic](https://github.com/arjunvijayanup/sravya-hearing-clinic) · [Live →](https://sravya-hearing-clinic-web.vercel.app)
+### 🏥 [Sravya Hearing Clinic](https://github.com/arjunvijayanup/sravya-hearing-clinic) · [Live →](https://www.sravyaclinic.com)
 > *Production business website for a speech & hearing clinic*
 
 A fully deployed business website for Sravya Speech & Hearing Clinic in Thrissur, Kerala. Clean, responsive, and live on Vercel.
